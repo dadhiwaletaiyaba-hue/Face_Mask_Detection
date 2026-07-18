@@ -129,7 +129,6 @@ st.divider()
 # Load Model
 # ---------------------------------
 model = load_model("face-mask-detector-new.keras")
-
 # ---------------------------------
 # Select Input
 # ---------------------------------
